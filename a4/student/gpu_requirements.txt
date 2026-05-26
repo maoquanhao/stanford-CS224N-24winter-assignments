@@ -1,7 +1,3 @@
-nltk
-docopt
-tqdm==4.29.1
-sentencepiece
-lxml==5.0.0
-sacrebleu
-tensorboard
+version https://git-lfs.github.com/spec/v1
+oid sha256:199ab9b6cb251b89c085a4d917bd3a4194ed20ceec4a5868108922f6ff3cc82e
+size 73
